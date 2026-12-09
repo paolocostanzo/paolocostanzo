@@ -19,7 +19,7 @@
 [![Email](https://img.shields.io/badge/Contact-FF6A00?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:me@paolocostanzo.com)
 
 <br/>
-<a href="https://app.hackthebox.com/public/users/2960827"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/htb-card-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/htb-card-light.svg" /><img src="assets/htb-card-dark.svg" width="360" alt="Hack The Box profile: rank, level and global ranking" /></picture></a>
+<a href="https://app.hackthebox.com/public/users/2960827"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/htb-card-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/htb-card-light.svg" /><img src="assets/htb-card-dark.svg" width="360" alt="Hack The Box profile: rank and level" /></picture></a>
 
 </div>
 
