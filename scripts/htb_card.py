@@ -13,7 +13,7 @@ LOGO = "m22.5106 6.4566.0008-.0123a.888.888 0 0 0-.2717-.6384c-.0084-.0084-.018-
 USER_ID = 2960827
 SHOW_GLOBAL_UNDER = 0  # global position hidden (set e.g. 1000 to show it again)
 # National standing is fixed text (not in HTB's public API). None hides it.
-COUNTRY_LABEL, COUNTRY_STANDING = "ITALY", None
+COUNTRY_LABEL, COUNTRY_STANDING = "ITALY", "TOP 10"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 STATE = ASSETS / "htb-state.json"
