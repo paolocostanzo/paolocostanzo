@@ -28,7 +28,7 @@
 <sub><code>// CONTRIBUTING TO</code></sub><br/><br/>
 <a href="https://aaif.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://paolocostanzo.github.io/brand/AAIF_Primary_Logo_White.svg" /><source media="(prefers-color-scheme: light)" srcset="https://paolocostanzo.github.io/brand/AAIF_Primary_Logo_Black.svg" /><img alt="Agentic AI Foundation" src="https://paolocostanzo.github.io/brand/AAIF_Primary_Logo_Black.svg" height="28" align="absmiddle" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/modelcontextprotocol/rust-sdk/pull/1402"><img src="https://img.shields.io/badge/Model_Context_Protocol-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="Model Context Protocol contributor" /></a>
 <br/><br/>
-<a href="https://genai.owasp.org/initiatives/ai-red-teaming-initiative/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_White.png" /><source media="(prefers-color-scheme: light)" srcset="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_Black.png" /><img alt="OWASP GenAI Security Project" src="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_Black.png" height="30" align="absmiddle" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab/pull/107"><img src="https://img.shields.io/badge/OWASP_GenAI_Security_Project-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP GenAI Security Project contributor" /></a>&nbsp;<a href="https://owasp.org/membership/"><img src="https://img.shields.io/badge/OWASP-member-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP member" /></a>&nbsp;<a href="https://github.com/OWASP/AISVS/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged"><img src="https://img.shields.io/badge/OWASP_AISVS-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP AISVS contributor" /></a>
+<a href="https://genai.owasp.org/initiatives/ai-red-teaming-initiative/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_White.png" /><source media="(prefers-color-scheme: light)" srcset="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_Black.png" /><img alt="OWASP GenAI Security Project" src="https://paolocostanzo.github.io/brand/OWASP_GenAI_Security_Project_Logo_Black.png" height="30" align="absmiddle" /></picture></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged"><img src="https://img.shields.io/badge/OWASP_GenAI_Security_Project-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP GenAI Security Project contributor" /></a>&nbsp;<a href="https://owasp.org/membership/"><img src="https://img.shields.io/badge/OWASP-member-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP member" /></a>&nbsp;<a href="https://github.com/OWASP/AISVS/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged"><img src="https://img.shields.io/badge/OWASP_AISVS-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP AISVS contributor" /></a>&nbsp;<a href="https://github.com/OWASP/Top-10-for-Personal-Agents/pull/15"><img src="https://img.shields.io/badge/OWASP_Top_10_for_Personal_AI_Agents-contributor-30363d?style=flat-square" height="20" align="absmiddle" alt="OWASP Top 10 for Personal AI Agents contributor" /></a>
 
 </div>
 
@@ -42,7 +42,7 @@ One problem: letting teams use AI agents and MCP servers without losing control 
 - **Detect** — what agent activity shows up in the logs, and how to detect misuse ([Outside the Prompt, part 4](https://paolocostanzo.github.io/would-your-logs-catch-it-ai-coding-agents/)).
 - **Govern** — agent usage and MCP access policies, AI telemetry and data-retention requirements, for security teams to implement.
 
-Evidence: [OWASP AISVS](https://github.com/OWASP/AISVS/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged) – requirements 10.4.7, 10.4.8, 10.4.22 (MCP tool and server approval) · [OWASP GenAI Red Team Lab](https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab/pull/107) – MCP rug pull sandbox and exploit · OWASP GenAI red teaming containment & scoping guidance · [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk/pull/1402) contributor · Outside the Prompt preprint + open lab.
+Evidence: [OWASP AISVS](https://github.com/OWASP/AISVS/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged) – requirements 10.4.7, 10.4.8, 10.4.22 (MCP tool and server approval) · [OWASP GenAI Red Team Lab](https://github.com/GenAI-Security-Project/GenAI-Red-Team-Lab/pulls?q=is%3Apr+author%3Apaolocostanzo+is%3Amerged) – two MCP labs: rug pull sandbox and exploit, repository trust · [OWASP Top 10 for Personal AI Agents](https://github.com/OWASP/Top-10-for-Personal-Agents/pull/15) – PAA01 Scenario 5 and its control test · OWASP GenAI red teaming containment & scoping guidance · [MCP Rust SDK](https://github.com/modelcontextprotocol/rust-sdk/pull/1402) contributor · Outside the Prompt preprint + open lab.
 
 ---
 
@@ -100,9 +100,11 @@ class PaoloCostanzo:
    │    │    (4-part series + open lab + preregistration, DOI) — Sep 2026 → now
    │    ├─ Contributor — Model Context Protocol (AAIF / Linux Foundation)
    │    │    — Rust SDK docs, released in rmcp v3.9.0 — since 2026
-   │    ├─ OWASP Member — contributor: OWASP AISVS, OWASP GenAI Security Project
+   │    ├─ OWASP Member — contributor: OWASP AISVS, OWASP GenAI Security Project,
+   │    │    OWASP Top 10 for Personal AI Agents
    │    │    — AISVS reqs. 10.4.7, 10.4.8, 10.4.22 · AI red teaming containment & scoping
-   │    │    — GenAI Red Team Lab: MCP rug pull sandbox & exploit
+   │    │    — GenAI Red Team Lab: MCP rug pull sandbox & exploit · MCP repository trust lab
+   │    │    — Top 10 for Personal AI Agents: founding member · PAA01 Scenario 5 & control test
    │    ├─ CTF writeups — 15 rooms, methodology over flags — Jul–Aug 2026
    │    ├─ MCP spec conformance: an executable test for a MUST NOT (13/13) — Jul 2026
    │    ├─ Crypto-drainer DaaS: $13,960 traced, Telegram infra infiltrated — Apr 2026
@@ -151,7 +153,7 @@ class PaoloCostanzo:
 
 ## `> cat /etc/research/publications.bib`
 
-**Now — Outside the Prompt** (Sep–Oct 2026): a four-part series on the trust boundaries of AI coding agents (configuration, startup, tool metadata, logs). Preprint published on 1 Nov 2026 ([Zenodo](https://zenodo.org/records/23867645)), submitted to a peer-reviewed journal.
+**Now — Outside the Prompt** (Sep–Oct 2026): a four-part series on the trust boundaries of AI coding agents (configuration, startup, tool metadata, logs). Preprint published on 1 Nov 2026 ([Zenodo](https://zenodo.org/records/23867645)), not peer reviewed.
 
 - [**Part 4 — Would your logs have caught it?**](https://paolocostanzo.github.io/would-your-logs-catch-it-ai-coding-agents/) *(27 Oct 2026)* — the events of parts 2 and 3 replayed in five AI coding agents: which default logs and host telemetry record them, against hours of normal use.
 - [**Part 3 — You approved the tool. Then it changed.**](https://paolocostanzo.github.io/approved-mcp-tools-can-change-after-you-say-yes/) *(20 Oct 2026)* — an approved MCP tool changes its description: none of eight AI coding agents asked for permission again because of the change.
